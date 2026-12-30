@@ -1,0 +1,21 @@
+WINDOWS SYSTEM EVENT LOG ANALYSIS
+
+Date: 30 December 2026
+Operating System: Windows 11
+
+Total Events Reviewed: 10
+
+Observations:
+1. All 10 events have Information severity.
+2. Event ID 7040: Service Control Manager.
+3. Event ID 19: Windows Update Client.
+4. Event IDs 2 and 5: Microsoft-Windows-IsolatedUserMode.
+
+Conclusion:
+Recent Windows System events were collected and reviewed.
+No Warning or Error level events appeared in this
+10-event sample.
+
+Note:
+This is a basic event log review, not a complete
+security audit.

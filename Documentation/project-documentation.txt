@@ -1,0 +1,43 @@
+WINDOWS SECURITY MONITORING LAB
+
+1. PROJECT OVERVIEW
+
+This project demonstrates basic Windows security monitoring
+using built-in Windows security tools and PowerShell.
+
+2. OBJECTIVES
+
+- Check Windows Defender Firewall status.
+- Verify Microsoft Defender Antivirus status.
+- Review recent Windows System Event Logs.
+- Document security observations.
+
+3. TOOLS USED
+
+- Windows 11
+- Microsoft Defender Firewall
+- Microsoft Defender Antivirus
+- PowerShell
+- Windows Event Logs
+
+4. FINDINGS
+
+Firewall:
+All three firewall profiles are enabled.
+
+Microsoft Defender:
+Antivirus and Real-Time Protection are enabled.
+
+Event Logs:
+10 recent System events were reviewed.
+All 10 events showed Information severity.
+
+5. CONCLUSION
+
+Basic Windows security checks were performed successfully.
+The observations were recorded for documentation
+and learning purposes.
+
+6. AUTHOR
+
+Bukka Sony

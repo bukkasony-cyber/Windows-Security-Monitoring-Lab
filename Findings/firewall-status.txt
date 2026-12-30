@@ -1,0 +1,17 @@
+WINDOWS DEFENDER FIREWALL STATUS
+
+Date: 30 December 2026
+Operating System: Windows 11
+
+Firewall Profile Results:
+
+1. Domain Profile: Enabled
+2. Private Profile: Enabled
+3. Public Profile: Enabled
+
+Observation:
+Windows Defender Firewall is enabled for all three network profiles.
+
+Conclusion:
+The firewall is active and provides network traffic protection
+based on the configured firewall rules.

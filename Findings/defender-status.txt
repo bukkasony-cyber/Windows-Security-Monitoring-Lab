@@ -1,0 +1,17 @@
+MICROSOFT DEFENDER STATUS
+
+Date: 30 December 2026
+Operating System: Windows 11
+
+Security Results:
+
+1. Antivirus Enabled: True
+2. Real-Time Protection: True
+3. Last Signature Update: 30 December 2026
+
+Observation:
+Microsoft Defender Antivirus is enabled.
+Real-Time Protection is also enabled.
+
+Conclusion:
+Microsoft Defender is active and providing antivirus protection.

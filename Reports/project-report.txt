@@ -1,0 +1,25 @@
+WINDOWS SECURITY MONITORING LAB - PROJECT REPORT
+
+Date: 30 December 2026
+
+1. FIREWALL CHECK
+Result: All three firewall profiles are enabled.
+Status: PASS
+
+2. MICROSOFT DEFENDER CHECK
+Antivirus Enabled: True
+Real-Time Protection: True
+Status: PASS
+
+3. EVENT LOG REVIEW
+Events Reviewed: 10
+Information Events: 10
+Warning/Error Events: 0
+Status: REVIEWED
+
+4. OVERALL CONCLUSION
+Basic Windows security monitoring checks were completed.
+The results were documented successfully.
+
+This project is for basic learning and does not represent
+a complete security audit.
